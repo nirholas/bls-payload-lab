@@ -2,13 +2,13 @@
 
 ## Job to be done
 
-Model BLS signature, public-key, and message aggregation payloads for Solana v1.
+Copy `key=value` notes about a BLS payload into a hashed JSON `schemeStudy` envelope and show how the envelope's own size compares with the 4,096-byte Solana transaction v1 limit. It does no BLS cryptography and does not add up the sizes you enter.
 
 ## User flow
 
 1. Connect a Wallet Standard wallet to identify the creator and inspect v1 support.
 2. Edit the supplied crypto example.
-3. Generate a deterministic `txv1-labs/1` artifact with a SHA-256 content digest.
+3. Generate a `txv1-labs/1` artifact with a SHA-256 content digest.
 4. Inspect encoded bytes, predicted v1 parts, and transaction savings over legacy.
 5. Copy or download the artifact for review and later publication.
 
@@ -22,4 +22,4 @@ This release is safe to deploy as a non-custodial generator. It does not claim t
 
 ## Growth loop
 
-Every downloaded artifact includes the product slug and a deterministic content hash. A future verified gallery can index successful transactions, reassemble multipart records, and issue a share card without central custody.
+Every downloaded artifact includes the product slug and a SHA-256 content hash. A future verified gallery can index successful transactions, reassemble multipart records, and issue a share card without central custody.
